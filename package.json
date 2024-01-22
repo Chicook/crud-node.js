@@ -4,8 +4,8 @@
   "description": "CRUD con Node.js",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "author": "Jean Paul Ferreira",
   "license": "MIT",
